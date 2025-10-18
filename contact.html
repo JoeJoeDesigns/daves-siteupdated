@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - David's Milford Plumbing</title>
+    <link rel="stylesheet" href="styles/contact.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>David's <span>Milford Plumbing</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "SnEiVE2bPqPxBmF5G",
+      });
+   })();
+</script>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact David</h1>
+            <p>Get in touch for all your plumbing needs in Eastern Massachusetts</p>
+        </div>
+    </section>
+
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Reach out to David for reliable plumbing services. I'm here to help with all your plumbing needs, from emergency repairs to new installations.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h3>Phone</h3>
+                            <p>(508) 598-8021</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>Email</h3>
+                            <p>davidplumber_@outlook.com</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>Service Area</h3>
+                            <p>Serving Eastern Massachusetts including:</p>
+                            <ul>
+                                <li>Milford</li>
+                                <li>Framingham</li>
+                                <li>Worcester</li>
+                                <li>Hopkinton</li>
+                                <li>Ashland</li>
+                                <li>Holliston</li>
+                                <li>And surrounding areas</li>
+                            </ul>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Friday: 7:00 AM - 7:00 PM</p>
+                            <p>Saturday: 9:00 AM - 5:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2>Request Service</h2>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="text" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Please describe your plumbing issue..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn" onclick="sendMail()">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-area">
+        <div class="container">
+            <h2>Service Area</h2>
+            <p>David provides plumbing services throughout Eastern Massachusetts. Below are the primary areas served:</p>
+
+            <div class="areas-grid">
+                <div class="area-card">
+                    <h3>Milford Area</h3>
+                    <ul>
+                        <li>Milford</li>
+                        <li>Hopkinton</li>
+                        <li>Ashland</li>
+                        <li>Holliston</li>
+                        <li>Medway</li>
+                    </ul>
+                </div>
+
+                <div class="area-card">
+                    <h3>Framingham Area</h3>
+                    <ul>
+                        <li>Framingham</li>
+                        <li>Natick</li>
+                        <li>Wayland</li>
+                        <li>Sudbury</li>
+                        <li>Marlborough</li>
+                    </ul>
+                </div>
+
+                <div class="area-card">
+                    <h3>Worcester Area</h3>
+                    <ul>
+                        <li>Worcester</li>
+                        <li>Shrewsbury</li>
+                        <li>Westborough</li>
+                        <li>Northborough</li>
+                        <li>Southborough</li>
+                    </ul>
+                </div>
+
+                <div class="area-card">
+                    <h3>Other Areas</h3>
+                    <ul>
+                        <li>Franklin</li>
+                        <li>Bellingham</li>
+                        <li>Uxbridge</li>
+                        <li>Blackstone</li>
+                        <li>And more!</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="area-note">
+                <p><strong>Note:</strong> Service availability may vary by location. Contact David to confirm service in your area.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="emergency-cta">
+        <div class="container">
+            <div class="emergency-content">
+                <h2>Emergency Service Available</h2>
+                <p>For urgent plumbing issues during business hours, David provides prompt emergency service.</p>
+                <div class="emergency-contact">
+                    <div class="emergency-phone">
+                        <h3>Call Directly</h3>
+                        <p>(508) 598-8021</p>
+                    </div>
+                    <div class="emergency-types">
+                        <h4>Common Emergencies:</h4>
+                        <ul>
+                            <li>Burst pipes</li>
+                            <li>Sewer backups</li>
+                            <li>No hot water</li>
+                            <li>Gas leaks</li>
+                            <li>Flooding</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>David's Milford Plumbing</h3>
+                    <p>Licensed & Insured Plumber</p>
+                    <p>Serving Eastern Massachusetts</p>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <p>Phone: (508) 598-8021</p>
+                    <p>Email: davidplumber_@outlook.com</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 David's Milford Plumbing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/contact.js"></script>
+</body>
+</html>
